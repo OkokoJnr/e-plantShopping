@@ -253,6 +253,7 @@ function ProductList({ onHomeClick }) {
     };
 
     const handleContinueShopping = (e) => {
+        console.log(e)
         e.preventDefault();
         setShowCart(false);
     };
